@@ -1,0 +1,25 @@
+# Python virtual environments
+.env
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env.*
+!.env.example
+
+# Local database files
+*.db
+*.sqlite3
+
+# macOS system files
+.DS_Store
+
+# Testing cache
+.pytest_cache/
+
+# Streamlit secrets
+.streamlit/secrets.toml
